@@ -2,17 +2,14 @@
 
 namespace Hans\Valravn\Http\Requests\Contracts;
 
+use Hans\Valravn\Http\Requests\Contracts\Traits\HasModel;
 use Illuminate\Validation\Rule;
 use Illuminate\Validation\Rules\Exists;
 
 abstract class BatchUpdateRequest extends VFormRequest
 {
-    /**
-     * Get related model class.
-     *
-     * @return string
-     */
-    abstract protected function model(): string;
+
+    use HasModel;
 
     /**
      * Get the validation rules that apply to the request.
@@ -40,6 +37,6 @@ abstract class BatchUpdateRequest extends VFormRequest
      */
     protected function existence(): Exists
     {
-        return Rule::exists($this->model(), 'id');
+        return Rule::exists(static::modelClass(), 'id');
     }
 }
