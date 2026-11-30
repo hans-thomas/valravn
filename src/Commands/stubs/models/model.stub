@@ -6,7 +6,7 @@ use App\Http\Resources\V1\{{MODEL::NAMESPACE}}\{{MODEL::CLASS}}\{{MODEL::CLASS}}
 use App\Http\Resources\V1\{{MODEL::NAMESPACE}}\{{MODEL::CLASS}}\{{MODEL::CLASS}}Resource;
 use App\Repositories\Contracts\{{MODEL::NAMESPACE}}\I{{MODEL::CLASS}}Repository;
 use App\Services\{{MODEL::NAMESPACE}}\{{MODEL::CLASS}}\{{MODEL::CLASS}}RelationsService;
-use App\Services\{{MODEL::NAMESPACE}}\{{MODEL::CLASS}}\{{MODEL::CLASS}}Service;
+use App\Services\{{MODEL::NAMESPACE}}\{{MODEL::CLASS}}\{{MODEL::CLASS}}CrudService;
 use Hans\Valravn\Models\Contracts\EntityClasses;
 use Hans\Valravn\Models\Contracts\Filterable;
 use Hans\Valravn\Models\Contracts\Loadable;
@@ -35,7 +35,7 @@ class {{MODEL::CLASS}} extends VModel implements Filterable, Loadable, ResourceC
     }
 
     public function getVService(): VService {
-        return app({{MODEL::CLASS}}Service::class);
+        return app({{MODEL::CLASS}}CrudService::class);
     }
 
     public function getVRelationsService(): VService {
