@@ -12,7 +12,7 @@ class PostCategoriesRequest extends BelongsToManyRequest
      *
      * @return string
      */
-    protected function model(): string
+    protected static function modelClass(): string
     {
         return Post::class;
     }
