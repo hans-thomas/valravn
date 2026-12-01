@@ -6,12 +6,12 @@ use Hans\Valravn\DTOs\BatchUpdateDto;
 use App\Exceptions\{{CRUD-SERVICE::NAMESPACE}}\{{CRUD-SERVICE::MODEL}}\{{CRUD-SERVICE::MODEL}}Exception;
 use App\Models\{{CRUD-SERVICE::NAMESPACE}}\{{CRUD-SERVICE::MODEL}};
 use App\Repositories\Contracts\{{CRUD-SERVICE::NAMESPACE}}\I{{CRUD-SERVICE::MODEL}}Repository;
-use Hans\Valravn\Services\Contracts\Service;
+use Hans\Valravn\Services\Contracts\VService;
 use Illuminate\Contracts\Pagination\Paginator;
 use Illuminate\Support\Facades\DB;
 use Throwable;
 
-class {{CRUD-SERVICE::MODEL}}CrudService extends Service {
+class {{CRUD-SERVICE::MODEL}}CrudService extends VService {
     private I{{CRUD-SERVICE::MODEL}}Repository $repository;
 
     public function __construct() {
